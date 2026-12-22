@@ -32,7 +32,7 @@ export default function Product() {
         "image":"https://img.drz.lazcdn.com/static/np/p/f96266f78d06f38e6b9d3a39ba535e74.jpg_200x200q80.jpg_.avif"
     },
     {
-        "name":"Acoustic Guitar matte finish",
+        "name":"Acoustic Guitar matte black",
         "price":"RS.5,399",
         "description":"⭐⭐⭐⭐⭐ (5.0)",
         "image":"https://img.drz.lazcdn.com/static/np/p/c5055bd69c1dfa7b1172c46f8fa97693.jpg_200x200q80.jpg_.avif"
